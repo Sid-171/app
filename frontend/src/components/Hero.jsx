@@ -16,7 +16,7 @@ const Hero = () => {
       </div>
       
       <div className="relative z-10 max-w-5xl mx-auto text-center">
-        <h1 className="text-7xl md:text-9xl font-light tracking-tight mb-6 animate-fade-in">
+        <h1 className="text-7xl md:text-9xl font-light tracking-tight mb-6 animate-fade-in" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
           {portfolioData.personal.name}
         </h1>
         <p className="text-2xl md:text-3xl text-gray-600 font-light mb-8 animate-fade-in-delay">
