@@ -25,8 +25,8 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-gray-200">
       <div className="max-w-7xl mx-auto px-6 md:px-12 py-4 flex justify-between items-center">
-        <a href="#" className="text-xl font-light tracking-tight hover:scale-105 transition-transform">
-          SS
+        <a href="#" className="text-lg font-mono hover:scale-105 transition-transform">
+          <span className="text-blue-600">def</span> <span className="font-medium">Siddhi</span><span className="text-gray-400">():</span>
         </a>
 
         {/* Desktop Navigation */}
