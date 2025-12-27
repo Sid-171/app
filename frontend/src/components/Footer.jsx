@@ -1,6 +1,6 @@
 import React from 'react';
 import { portfolioData } from '../mock';
-import { Mail, Linkedin, MapPin } from 'lucide-react';
+import { Mail, Linkedin, MapPin, Github } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -41,6 +41,20 @@ const Footer = () => {
                   className="text-lg hover:text-gray-300 transition-colors"
                 >
                   Connect with me
+                </a>
+              </div>
+            </div>
+            <div className="flex items-start space-x-4">
+              <Github className="w-5 h-5 mt-1 flex-shrink-0" />
+              <div>
+                <p className="text-sm text-gray-400 mb-1">GitHub</p>
+                <a
+                  href={portfolioData.personal.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-lg hover:text-gray-300 transition-colors"
+                >
+                  View Projects
                 </a>
               </div>
             </div>
