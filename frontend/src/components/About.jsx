@@ -34,6 +34,17 @@ const About = () => {
                 View Profile
               </a>
             </div>
+            <div className="border-l-2 border-black pl-6">
+              <h3 className="text-sm uppercase tracking-wider text-gray-500 mb-2">GitHub</h3>
+              <a 
+                href={portfolioData.personal.github} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-lg font-light hover:text-gray-600 transition-colors"
+              >
+                View Projects
+              </a>
+            </div>
           </div>
         </div>
       </div>
