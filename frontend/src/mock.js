@@ -8,6 +8,7 @@ export const portfolioData = {
     email: "shindesiddhi638@gmail.com",
     phone: "+91-7249242772",
     linkedin: "https://www.linkedin.com/in/siddhi-shinde17/",
+    github: "https://github.com/Sid-171",
     summary: "AI/ML-focused engineer with expertise in Deep Learning, LLMs, and cloud-based ML operations. Experienced in developing scalable, production-ready ML models using GCP, TensorFlow, and Python. Passionate about building dynamic, responsive web applications with a focus on creating efficient, scalable, and user-friendly solutions."
   },
   
